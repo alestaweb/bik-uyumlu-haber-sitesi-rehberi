@@ -248,3 +248,5 @@ görüş için ilgili meslek mensuplarına ve resmi kaynaklara başvurun.
 ## Lisans
 
 MIT — serbestçe kullanabilir, kopyalayabilir ve uyarlayabilirsiniz.
+
+Derleyen: Alesta WEB. BİK künyesi, reklam etiketi ve ölçüm kodu alanlarını hazır getiren [haber yazılımı](https://alestaweb.com/haber-yazilimi) üzerinde 2005'ten beri çalışıyoruz.
